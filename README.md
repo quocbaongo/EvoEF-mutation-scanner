@@ -135,7 +135,3 @@ Click any cell of the heatmap to see the substitution in the structure; hover to
   <img src="docs/images/leptin_rotation.gif" width="520">
   <br><em>Fig. 4 Mean ΔΔG per residue mapped on the structure (<code>view_stability.pml</code> in PyMOL). Red residues are the most mutation-sensitive</em>
 </p>
-
-### Acknowledgements
-
-The interactive viewer uses [3Dmol.js](https://3dmol.csb.pitt.edu/) (BSD-3-Clause, see [docs/3Dmol.js-LICENSE.txt](docs/3Dmol.js-LICENSE.txt)): Rego N, Koes D. *3Dmol.js: molecular visualization with WebGL.* Bioinformatics 2015;31(8):1322–1324.
