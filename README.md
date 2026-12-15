@@ -121,17 +121,12 @@ Click any cell of the heatmap to see the substitution in the structure; hover to
 
 <p align="center">
   <a href="https://quocbaongo.github.io/Automated_mutation_screening_with_EvoEF/">
-    <img src="docs/images/interactive_viewer.png" width="900">
+    <img src="CaseStudy_leptin_mutation_screening/interactive_viewer.png" width="900">
   </a>
   <br><em>Fig. 2 Interactive viewer (<code>interactive_viewer.html</code>): the ΔΔG matrix of leptin linked to its structure. Selected: Y61→D, ΔΔG = 3.97</em>
 </p>
 
 <p align="center">
-  <img src="docs/images/leptin_heatmap.png" width="900">
+  <img src="CaseStudy_leptin_mutation_screening/leptin_heatmap.png" width="900">
   <br><em>Fig. 3 Mutational landscape (<code>ddG_heatmap_stability.png</code>); the dot marks the wild-type residue, rows are the mutant amino acids</em>
-</p>
-
-<p align="center">
-  <img src="docs/images/leptin_rotation.gif" width="520">
-  <br><em>Fig. 4 Mean ΔΔG per residue mapped on the structure (<code>view_stability.pml</code> in PyMOL). Red residues are the most mutation-sensitive</em>
 </p>
