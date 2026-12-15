@@ -115,6 +115,8 @@ Click any cell of the heatmap to see the substitution in the structure; hover to
   <br><em>Fig. 2 Interactive viewer (<code>interactive_viewer.html</code>): the ΔΔG matrix of leptin linked to its structure. Selected: Y61→D, ΔΔG = 3.97</em>
 </p>
 
+<br>
+
 <p align="center">
   <img src="CaseStudy_leptin_mutation_screening/leptin_heatmap.png" width="900">
   <br><em>Fig. 3 Mutational landscape (<code>ddG_heatmap_stability.png</code>); the dot marks the wild-type residue, rows are the mutant amino acids</em>
