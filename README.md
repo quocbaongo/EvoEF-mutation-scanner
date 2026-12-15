@@ -86,6 +86,7 @@ Below is a case study of investigating the effect of all possible single point m
   <img src="CaseStudy_leptin_mutation_screening/LeptinStructure.png">
   <br><em>Fig. 1 Illustration of leptin protein structure</em>
 </p>
+<br>
 
 Screening (requires EvoEF):
 
