@@ -1,16 +1,5 @@
 # Automated mutation screening with EvoEF
 
-<p align="center">
-  <a href="https://quocbaongo.github.io/Automated_mutation_screening_with_EvoEF/">
-    <img src="docs/images/interactive_viewer.png" width="900"
-         alt="Interactive viewer: mutational landscape of leptin (left) linked to its 3D structure (right)">
-  </a>
-</p>
-<p align="center">
-  <b><a href="https://quocbaongo.github.io/Automated_mutation_screening_with_EvoEF/">▶ Try the live interactive demo</a></b><br>
-  Click a row or cell of the heatmap and the residue is highlighted in the 3D structure (in every identical copy of an oligomer).
-</p>
-
 EvoEF (EvoDesign physical Energy Function) is a physical energy function that was developed for de novo protein sequence design given a protein backbone scaffold. The energy function can be specifically used to assess the impact of mutations on protein structural stability and protein-protein binding energy. The first version of the energy function can be found [here](https://github.com/tommyhuangthu/EvoEF), and the second version can be found [here](https://github.com/tommyhuangthu/EvoEF2).
 
 When utilizing EvoEF to screen the effects of mutations on protein stability and binding energy, users must follow the following procedure:
@@ -116,7 +105,7 @@ Unzip `leptin_analysis.zip` and open `leptin_analysis/interactive_viewer.html` i
 
 ### Results
 
-**[▶ Explore the result interactively](https://quocbaongo.github.io/Automated_mutation_screening_with_EvoEF/)** (Fig. 2).
+**[▶ Explore the result interactively](https://quocbaongo.github.io/Leptin_mutation_screening_outcome/)** (Fig. 2).
 Click any cell of the heatmap to see the substitution in the structure; hover to read its ΔΔG.
 
 <p align="center">
