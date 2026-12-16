@@ -113,7 +113,7 @@ Click any cell of the heatmap to see the substitution in the structure; hover to
   <a href="https://quocbaongo.github.io/Automated_mutation_screening_with_EvoEF/">
     <img src="CaseStudy_leptin_mutation_screening/interactive_viewer.png" width="900">
   </a>
-  <br><em><strong>Fig. 2.</strong> Interactive viewer (<code>interactive_viewer.html (<a href=https://github.com/quocbaongo/EvoEF-mutation-scanner/blob/main/CaseStudy_leptin_mutation_screening/interactive_viewer.html)></code>): the ΔΔG matrix of leptin linked to its structure. Selected: Y61→D, ΔΔG = 3.97</em>
+  <br><em><strong>Fig. 2</strong> Interactive viewer (<a href="https://github.com/quocbaongo/EvoEF-mutation-scanner/blob/main/CaseStudy_leptin_mutation_screening/interactive_viewer.html"><code>interactive_viewer.html</code></a>): the ΔΔG matrix of leptin linked to its structure. Selected: Y61→D, ΔΔG = 3.97 kcal/mol</em>
 </p>
 
 <br>
