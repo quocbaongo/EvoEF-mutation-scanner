@@ -76,7 +76,7 @@ Useful options: `--metric {mean,median,min,max}` (per-residue summary used for t
 
 ### Multimeric proteins
 
-Identical chains are treated as one molecule. Because a mutation is applied to all copies at once, there is one ΔΔG per position and substitution: the matrix, the heatmap and the viewer have **one row per position of the molecule**, labelled with all its copies (for example `Y61 (A61;B61;C61)`), and the value is written to every copy in the 3D outputs. Chains of different sequences (for example HA1 and HA2 of hemagglutinin) form separate blocks. Copies may be numbered differently. With `--MutChain A` only one copy is mutated.
+Identical chains are treated as one molecule. Because a mutation is applied to all copies at once, there is one ΔΔG per position and substitution: the matrix, the heatmap and the viewer have **one row per position of the molecule**, labelled with all of its copies (for example `Y61 (A61;B61;C61)`), and the value is written to every copy in the 3D outputs. Chains of different sequences (for example HA1 and HA2 of hemagglutinin) form separate blocks. Copies may be numbered differently. With `--MutChain A` only one copy is mutated.
 
 ## Case study: Large-scale mutation screening on leptin protein
 
