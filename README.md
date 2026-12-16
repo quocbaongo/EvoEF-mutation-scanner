@@ -95,7 +95,7 @@ python Program/Mutation_Screening.py --mode stability --EvoEFSuffix /path/to/Evo
        --PDBFile CaseStudy_leptin_mutation_screening/Leptin_structure_noH.pdb --outdir leptin_results
 ```
 
-The outcome is a text file, [wt_mutant_stability_file.txt](CaseStudy_leptin_mutation_screening/wt_mutant_stability_file.txt), containing the raw stability energy in EvoEF units for each WT and MT leptin structure. This file is included in the repository, so the analysis can be reproduced without EvoEF:
+The outcome is a text file, [wt_mutant_stability_file.txt](https://github.com/quocbaongo/EvoEF-mutation-scanner/blob/main/CaseStudy_leptin_mutation_screening/wt_mutant_stability_file.txt), containing the raw stability energy in EvoEF units for each WT and MT leptin structure. This file is included in the repository, so the analysis can be reproduced without EvoEF:
 
 ```bash
 python Program/Analyze_Results.py --PDBFile CaseStudy_leptin_mutation_screening/Leptin_structure_noH.pdb \
