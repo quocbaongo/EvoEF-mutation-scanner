@@ -20,8 +20,8 @@ Strictly following the demonstrated procedure for every single point mutation ca
 ## Installation
 
   * Python ≥ 3.8 and `pip install biopython numpy matplotlib`
-  * a working [EvoEF](https://github.com/tommyhuangthu/EvoEF) or [EvoEF2](https://github.com/tommyhuangthu/EvoEF2) binary (pass its location with `--EvoEFSuffix`)
-  * clone this repository; the scripts are in [`Program/`](Program) (`function.py` must stay next to them)
+  * A working [EvoEF](https://github.com/tommyhuangthu/EvoEF) or [EvoEF2](https://github.com/tommyhuangthu/EvoEF2) binary (pass its location with `--EvoEFSuffix`)
+  * Clone this repository; the scripts are in [`Program/`](Program) (`function.py` must stay next to them)
 
 ## Usage
 
