@@ -120,5 +120,5 @@ Click any cell of the heatmap to see the substitution in the structure; hover to
 
 <p align="center">
   <img src="CaseStudy_leptin_mutation_screening/leptin_heatmap.png" width="900">
-  <br><em><strong>Fig. 3.</strong> Mutational landscape (<code>ddG_heatmap_stability.png</code>); the dot marks the wild-type residue, rows are the mutant amino acids</em>
+  <br><em><strong>Fig. 3.</strong> Mutational landscape (<a href="https://github.com/quocbaongo/EvoEF-mutation-scanner/blob/main/CaseStudy_leptin_mutation_screening/interactive_viewer.html"><code>ddG_heatmap_stability.png</code>); the dot marks the wild-type residue, rows are the mutant amino acids</em>
 </p>
