@@ -84,7 +84,7 @@ Below is a case study of investigating the effect of all possible single point m
 
 <p align="center">
   <img src="CaseStudy_leptin_mutation_screening/LeptinStructure.png">
-  <br><em>**Fig. 1** Illustration of leptin protein structure</em>
+  <br><em><strong>Fig. 1</strong> Illustration of leptin protein structure</em>
 </p>
 <br>
 
