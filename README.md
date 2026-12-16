@@ -66,9 +66,9 @@ The archive contains, for every energy file (`<tag>` is `stability` or `binding_
 | `ddG_<tag>.txt` | ΔΔG = E(mutant) − E(wild-type) for every mutation |
 | `ddG_matrix_<tag>.csv` | matrix with the residues as rows and the mutated amino acids as columns (each cell is a ΔΔG) |
 | `ddG_heatmap_<tag>.png` | mutational-landscape heatmap |
-| `ddG_<tag>_bfactor.pdb`, `view_<tag>.pml` | per-residue ΔΔG summary stored in the B-factor column, with a PyMOL script that colours the structure (blue = stabilising, red = destabilising, grey = not screened) |
+| `ddG_<tag>_bfactor.pdb`, `view_<tag>.pml` | per-residue ΔΔG summary stored in the B-factor column, with a PyMOL script that colors the structure (blue = stabilising, red = destabilising, grey = not screened) |
 | `residue_summary_<tag>.csv` | mean, median, minimum and maximum ΔΔG per residue |
-| `interactive_viewer.html` | heatmap and 3D structure side by side (all energy files in one page) |
+| `interactive_viewer.html` | heatmap and 3D structure side by side |
 
 The analysis delivers **one file**, `analysis.zip` (or the path given with `--output`; `.zip` is added if missing), and nothing else: everything is created in a temporary folder and only the finished, verified archive is written. It unpacks into a single folder named after the archive. Unzip it before opening `interactive_viewer.html`; the page and the PyMOL scripts need the files next to each other. An existing archive is replaced only when the new one is complete.
 
