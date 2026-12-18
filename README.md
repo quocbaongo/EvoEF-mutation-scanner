@@ -1,9 +1,9 @@
 # Automated mutation screening with EvoEF
 <br>
 <p align="center">
-  <a href="https://quocbaongo.github.io/Automated_mutation_screening_with_EvoEF/">
-    <img src="docs/images/interactive_viewer.png" width="900"
-         alt="Interactive viewer: mutational landscape of leptin (left) linked to its 3D structure (right)">
+  <a href="https://quocbaongo.github.io/EvoEF-mutation-scanner/">
+    <img src="CaseStudy_leptin_mutation_screening/interactive_viewer.png" width="900"
+         alt="Interactive viewer: Leptin mutational landscape (left) linked to its 3D structure (right)">
   </a>
 </p>
 <p align="center">
