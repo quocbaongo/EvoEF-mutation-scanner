@@ -8,7 +8,7 @@
 </p>
 <p align="center">
   <b><a href="https://quocbaongo.github.io/Leptin_mutation_screening_outcome/">▶ Try the live interactive demo</a></b><br>
-  Interactive viewer: Leptin mutational landscape (left) linked to its 3D structure (right)
+  Interactive viewer: Leptin mutational landscape (left) linked to its 3D structure (right)<br>
   Click a row or cell of the heatmap and the residue is highlighted in the 3D structure (in every identical copy of an oligomer).
 </p>
 
