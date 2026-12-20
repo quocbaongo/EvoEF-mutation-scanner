@@ -13,6 +13,12 @@
 </p>
 
 <br>
+<p align="center">
+  <a href="https://quocbaongo.github.io/EvoEF-mutation-scanner/">
+    <img src="CaseStudy_leptin_mutation_screening/Antibody_screening.png" width="900">
+  </a>
+</p>
+<br>
 
 **EvoEF (EvoDesign physical Energy Function)** is a physical energy function that was developed for de novo protein sequence design given a protein backbone scaffold. The energy function can be specifically used to assess the impact of mutations on protein structural stability and protein-protein binding energy. The first version of the energy function can be found [here](https://github.com/tommyhuangthu/EvoEF), and the second version can be found [here](https://github.com/tommyhuangthu/EvoEF2).
 
